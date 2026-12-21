@@ -1,0 +1,6 @@
+- Use `tools/leap-year-util.py` when asked whether a year is a leap year.
+- Ask for the year if it is missing; do not assume one.
+- Accept only a four-digit year from 1000 through 3000, inclusive; ask for a valid year if the supplied value is outside this range or not four digits.
+- Run from the project root: `python .\tools\leap-year-util.py <year>`, replacing `<year>` with the supplied year.
+- Present the year and whether it is a leap year, using the tool's output.
+- Report tool errors explicitly; do not invent a result.

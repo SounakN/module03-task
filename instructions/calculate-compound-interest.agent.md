@@ -1,0 +1,7 @@
+- Use `tools/compound_interest.py` when asked to calculate a final amount and interest earned with compound interest.
+- Ask for any missing principal, annual interest rate, compounds per year, or total years; do not assume values.
+- Enter the annual rate as a percentage: use `5` for 5%, not `0.05`.
+- Run from the project root: `python .\tools\compound_interest.py <principal> <annual_rate> <compounds_per_year> <years>`.
+- Use a finite, non-negative principal and duration, a finite annual rate, and a positive integer compounding frequency; the rate must be greater than negative 100 times the frequency.
+- Present the final amount and interest earned as printed by the tool, along with the inputs and currency if provided.
+- Report calculation or input errors explicitly; do not invent results.

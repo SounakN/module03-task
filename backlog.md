@@ -65,6 +65,10 @@ This backlog follows the spec's four-week delivery plan and MVP implementation o
 - [ ] Add unit tests for addition, subtraction, multiplication, and division.
 - [ ] Include division in the `main.py` demonstration if it is intended to remain a public example.
 
+### Leap Year Utility
+
+- [ ] Add a command-line task that accepts a year as an argument and reports whether it is a leap year.
+
 ## Core Features
 
 ### Week 2: Randomized Interviews and Candidate Submissions
