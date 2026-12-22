@@ -6,68 +6,68 @@ This backlog follows the spec's four-week delivery plan and MVP implementation o
 
 ### Week 1: Foundation
 
-- [ ] Create a Python/FastAPI backend project with configured environments and dependency management. — GitHub issue #1
-- [ ] Create a React frontend project with routing, build, lint, and formatting configuration. — GitHub issue #2
-- [ ] Define shared environment-variable names for database, Redis, object storage, secrets, email, and OpenAI settings. — GitHub issue #3
-- [ ] Configure CI to run backend tests, frontend tests, linting, type checks, and builds. — GitHub issue #4
-- [ ] Configure PostgreSQL migrations and a local development database. — GitHub issue #5
-- [ ] Configure Redis or an equivalent queue and cache service. — GitHub issue #6
-- [ ] Define API error, validation, pagination, and audit-event conventions. — GitHub issue #7
-- [ ] Define structured logging without logging candidate response content or secrets. — GitHub issue #8
-- [ ] Define and migrate core entities: — GitHub issue #9
-  - [ ] `User` — GitHub issue #10
-  - [ ] `Candidate` — GitHub issue #11
-  - [ ] `InterviewTemplate` — GitHub issue #12
-  - [ ] `Question` — GitHub issue #13
-  - [ ] `Rubric` — GitHub issue #14
-  - [ ] `Interview` — GitHub issue #15
-  - [ ] `InterviewSection` — GitHub issue #16
-  - [ ] `Response` — GitHub issue #17
-  - [ ] `CodeSnapshot` — GitHub issue #18
-  - [ ] `Evaluation` — GitHub issue #19
-  - [ ] `Recommendation` — GitHub issue #20
-  - [ ] `Appeal` — GitHub issue #21
-  - [ ] `Recording` — GitHub issue #22
-  - [ ] `Report` — GitHub issue #23
-  - [ ] `AuditEvent` — GitHub issue #24
-- [ ] Add database constraints for rubric weights, retention expiry, unique candidate links, and append-only audit events. — GitHub issue #25
-- [ ] Implement Argon2 or another reviewed password KDF. — GitHub issue #26
-- [ ] Implement internal login, logout, and password-reset endpoints. — GitHub issue #27
-- [ ] Implement internal session or token security with CSRF protection. — GitHub issue #28
-- [ ] Implement role-based access control for Administrator, Recruiter, Interviewer, and Hiring Manager. — GitHub issue #29
-- [ ] Implement server-side authorization guards on every protected endpoint. — GitHub issue #30
-- [ ] Implement MFA configuration hooks if password recovery policy permits it. — GitHub issue #31
-- [ ] Add signed, short-lived candidate link generation and validation. — GitHub issue #32
-- [ ] Generate non-enumerable candidate tokens with configurable expiry. — GitHub issue #33
-- [ ] Add candidate profile and consent records. — GitHub issue #34
-- [ ] Implement consent capture before recording or candidate-data processing. — GitHub issue #35
-- [ ] Implement recruiter candidate and invite creation flows. — GitHub issue #36
-- [ ] Implement candidate invite email integration with the approved provider and sender domain. — GitHub issue #37
+- [ ] Create a Python/FastAPI backend project with configured environments and dependency management. — [GitHub issue #1](https://github.com/SounakN/jira-confluence-automation/issues/1)
+- [ ] Create a React frontend project with routing, build, lint, and formatting configuration. — [GitHub issue #2](https://github.com/SounakN/jira-confluence-automation/issues/2)
+- [ ] Define shared environment-variable names for database, Redis, object storage, secrets, email, and OpenAI settings. — [GitHub issue #3](https://github.com/SounakN/jira-confluence-automation/issues/3)
+- [ ] Configure CI to run backend tests, frontend tests, linting, type checks, and builds. — [GitHub issue #4](https://github.com/SounakN/jira-confluence-automation/issues/4)
+- [ ] Configure PostgreSQL migrations and a local development database. — [GitHub issue #5](https://github.com/SounakN/jira-confluence-automation/issues/5)
+- [ ] Configure Redis or an equivalent queue and cache service. — [GitHub issue #6](https://github.com/SounakN/jira-confluence-automation/issues/6)
+- [ ] Define API error, validation, pagination, and audit-event conventions. — [GitHub issue #7](https://github.com/SounakN/jira-confluence-automation/issues/7)
+- [ ] Define structured logging without logging candidate response content or secrets. — [GitHub issue #8](https://github.com/SounakN/jira-confluence-automation/issues/8)
+- [ ] Define and migrate core entities: — [GitHub issue #9](https://github.com/SounakN/jira-confluence-automation/issues/9)
+  - [ ] `User` — [GitHub issue #10](https://github.com/SounakN/jira-confluence-automation/issues/10)
+  - [ ] `Candidate` — [GitHub issue #11](https://github.com/SounakN/jira-confluence-automation/issues/11)
+  - [ ] `InterviewTemplate` — [GitHub issue #12](https://github.com/SounakN/jira-confluence-automation/issues/12)
+  - [ ] `Question` — [GitHub issue #13](https://github.com/SounakN/jira-confluence-automation/issues/13)
+  - [ ] `Rubric` — [GitHub issue #14](https://github.com/SounakN/jira-confluence-automation/issues/14)
+  - [ ] `Interview` — [GitHub issue #15](https://github.com/SounakN/jira-confluence-automation/issues/15)
+  - [ ] `InterviewSection` — [GitHub issue #16](https://github.com/SounakN/jira-confluence-automation/issues/16)
+  - [ ] `Response` — [GitHub issue #17](https://github.com/SounakN/jira-confluence-automation/issues/17)
+  - [ ] `CodeSnapshot` — [GitHub issue #18](https://github.com/SounakN/jira-confluence-automation/issues/18)
+  - [ ] `Evaluation` — [GitHub issue #19](https://github.com/SounakN/jira-confluence-automation/issues/19)
+  - [ ] `Recommendation` — [GitHub issue #20](https://github.com/SounakN/jira-confluence-automation/issues/20)
+  - [ ] `Appeal` — [GitHub issue #21](https://github.com/SounakN/jira-confluence-automation/issues/21)
+  - [ ] `Recording` — [GitHub issue #22](https://github.com/SounakN/jira-confluence-automation/issues/22)
+  - [ ] `Report` — [GitHub issue #23](https://github.com/SounakN/jira-confluence-automation/issues/23)
+  - [ ] `AuditEvent` — [GitHub issue #24](https://github.com/SounakN/jira-confluence-automation/issues/24)
+- [ ] Add database constraints for rubric weights, retention expiry, unique candidate links, and append-only audit events. — [GitHub issue #25](https://github.com/SounakN/jira-confluence-automation/issues/25)
+- [ ] Implement Argon2 or another reviewed password KDF. — [GitHub issue #26](https://github.com/SounakN/jira-confluence-automation/issues/26)
+- [ ] Implement internal login, logout, and password-reset endpoints. — [GitHub issue #27](https://github.com/SounakN/jira-confluence-automation/issues/27)
+- [ ] Implement internal session or token security with CSRF protection. — [GitHub issue #28](https://github.com/SounakN/jira-confluence-automation/issues/28)
+- [ ] Implement role-based access control for Administrator, Recruiter, Interviewer, and Hiring Manager. — [GitHub issue #29](https://github.com/SounakN/jira-confluence-automation/issues/29)
+- [ ] Implement server-side authorization guards on every protected endpoint. — [GitHub issue #30](https://github.com/SounakN/jira-confluence-automation/issues/30)
+- [ ] Implement MFA configuration hooks if password recovery policy permits it. — [GitHub issue #31](https://github.com/SounakN/jira-confluence-automation/issues/31)
+- [ ] Add signed, short-lived candidate link generation and validation. — [GitHub issue #32](https://github.com/SounakN/jira-confluence-automation/issues/32)
+- [ ] Generate non-enumerable candidate tokens with configurable expiry. — [GitHub issue #33](https://github.com/SounakN/jira-confluence-automation/issues/33)
+- [ ] Add candidate profile and consent records. — [GitHub issue #34](https://github.com/SounakN/jira-confluence-automation/issues/34)
+- [ ] Implement consent capture before recording or candidate-data processing. — [GitHub issue #35](https://github.com/SounakN/jira-confluence-automation/issues/35)
+- [ ] Implement recruiter candidate and invite creation flows. — [GitHub issue #36](https://github.com/SounakN/jira-confluence-automation/issues/36)
+- [ ] Implement candidate invite email integration with the approved provider and sender domain. — [GitHub issue #37](https://github.com/SounakN/jira-confluence-automation/issues/37)
 
 ### Week 1: Question Bank Foundation
 
-- [ ] Create question CRUD screens and API endpoints for authorized users. — GitHub issue #38
-- [ ] Add fields for prompt, type, topic, difficulty, reference answer, expected outcomes, and publication state. — GitHub issue #39
-- [ ] Implement rubric CRUD endpoints and validation. — GitHub issue #40
-- [ ] Validate that rubric weights sum to 100 percent where applicable. — GitHub issue #41
-- [ ] Implement interview template CRUD endpoints. — GitHub issue #42
-- [ ] Store template topic counts, difficulty mix, section time limits, and rubric weights. — GitHub issue #43
-- [ ] Implement question publishing and prevent unpublished questions from entering randomized interviews. — GitHub issue #44
-- [ ] Seed approved Java 8, JVM, OOP, SOLID, design-pattern, test automation, debugging, and code-review topics. — GitHub issue #45
+- [ ] Create question CRUD screens and API endpoints for authorized users. — [GitHub issue #38](https://github.com/SounakN/jira-confluence-automation/issues/38)
+- [ ] Add fields for prompt, type, topic, difficulty, reference answer, expected outcomes, and publication state. — [GitHub issue #39](https://github.com/SounakN/jira-confluence-automation/issues/39)
+- [ ] Implement rubric CRUD endpoints and validation. — [GitHub issue #40](https://github.com/SounakN/jira-confluence-automation/issues/40)
+- [ ] Validate that rubric weights sum to 100 percent where applicable. — [GitHub issue #41](https://github.com/SounakN/jira-confluence-automation/issues/41)
+- [ ] Implement interview template CRUD endpoints. — [GitHub issue #42](https://github.com/SounakN/jira-confluence-automation/issues/42)
+- [ ] Store template topic counts, difficulty mix, section time limits, and rubric weights. — [GitHub issue #43](https://github.com/SounakN/jira-confluence-automation/issues/43)
+- [ ] Implement question publishing and prevent unpublished questions from entering randomized interviews. — [GitHub issue #44](https://github.com/SounakN/jira-confluence-automation/issues/44)
+- [ ] Seed approved Java 8, JVM, OOP, SOLID, design-pattern, test automation, debugging, and code-review topics. — [GitHub issue #45](https://github.com/SounakN/jira-confluence-automation/issues/45)
 
 ### Repository Baseline: Calculator Utility
 
-- [ ] Preserve the `add(a, b)` arithmetic operation in `calculator.py`. — GitHub issue #46
-- [ ] Preserve the `subtract(a, b)` arithmetic operation in `calculator.py`. — GitHub issue #47
-- [ ] Preserve the `multiply(a, b)` arithmetic operation in `calculator.py`. — GitHub issue #48
-- [ ] Preserve the `divide(a, b)` arithmetic operation in `calculator.py`. — GitHub issue #49
-- [ ] Add a `ZeroDivisionError` guard or documented behavior for division by zero. — GitHub issue #50
-- [ ] Add unit tests for addition, subtraction, multiplication, and division. — GitHub issue #51
-- [ ] Include division in the `main.py` demonstration if it is intended to remain a public example. — GitHub issue #52
+- [ ] Preserve the `add(a, b)` arithmetic operation in `calculator.py`. — [GitHub issue #46](https://github.com/SounakN/jira-confluence-automation/issues/46)
+- [ ] Preserve the `subtract(a, b)` arithmetic operation in `calculator.py`. — [GitHub issue #47](https://github.com/SounakN/jira-confluence-automation/issues/47)
+- [ ] Preserve the `multiply(a, b)` arithmetic operation in `calculator.py`. — [GitHub issue #48](https://github.com/SounakN/jira-confluence-automation/issues/48)
+- [ ] Preserve the `divide(a, b)` arithmetic operation in `calculator.py`. — [GitHub issue #49](https://github.com/SounakN/jira-confluence-automation/issues/49)
+- [ ] Add a `ZeroDivisionError` guard or documented behavior for division by zero. — [GitHub issue #50](https://github.com/SounakN/jira-confluence-automation/issues/50)
+- [ ] Add unit tests for addition, subtraction, multiplication, and division. — [GitHub issue #51](https://github.com/SounakN/jira-confluence-automation/issues/51)
+- [ ] Include division in the `main.py` demonstration if it is intended to remain a public example. — [GitHub issue #52](https://github.com/SounakN/jira-confluence-automation/issues/52)
 
 ### Leap Year Utility
 
-- [ ] Add a command-line task that accepts a year as an argument and reports whether it is a leap year. — GitHub issue #53
+- [ ] Add a command-line task that accepts a year as an argument and reports whether it is a leap year. — [GitHub issue #53](https://github.com/SounakN/jira-confluence-automation/issues/53)
 
 ## Core Features
 
