@@ -10,6 +10,21 @@
         "-File",
         "C:\\MCP\\mcp-echo.ps1"
       ]
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${input:github_token}"
+      }
     }
-  }
+  },
+  "inputs": [
+    {
+      "id": "github_token",
+      "type": "promptString",
+      "description": "Enter GitHub Personal Access Token",
+      "password": true
+    }
+  ]
 }
