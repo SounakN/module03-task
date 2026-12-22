@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "echo-windows": {
+      "type": "stdio",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:\\MCP\\mcp-echo.ps1"
+      ]
+    }
+  }
+}
