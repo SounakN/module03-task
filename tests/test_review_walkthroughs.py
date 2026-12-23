@@ -45,8 +45,11 @@ class ReviewWalkthroughsTests(unittest.TestCase):
             )
             self.assertEqual(run.call_count, 2)
             for call, name in zip(run.call_args_list, ("a", "b")):
-                self.assertIn("Check changed behavior.", call.kwargs["input"])
-                self.assertIn(f"Walkthrough {name}.", call.kwargs["input"])
+                command = call.args[0]
+                prompt = command[command.index("--prompt") + 1]
+                self.assertIn("Check changed behavior.", prompt)
+                self.assertIn(f"Walkthrough {name}.", prompt)
+                self.assertEqual(call.kwargs["stdin"], subprocess.DEVNULL)
                 self.assertIn("--deny-tool=shell", call.args[0])
                 self.assertIn("--deny-tool=write", call.args[0])
                 self.assertEqual(
