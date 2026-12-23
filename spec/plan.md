@@ -7,14 +7,15 @@ prerequisite gate.
 [specification](./specification.md), and
 [clarification review](./clarify.md).
 
-The current specification does not identify a concrete automation, roles, or
-integration method. This plan therefore describes phases and gates, not an
-approved implementation design or commitment to particular workflows.
+The specification now identifies a draft first automation: creating a Jira
+issue from a form. Roles and the integration method remain undecided. This plan
+therefore describes phases and gates, not an approved implementation design.
 
 ## Prerequisite Gate — Resolve and Approve the MVP
 
-1. Choose one concrete automation and document its users, trigger, inputs,
-   target resources, side effects, results, exclusions, and acceptance tests.
+1. Confirm the selected Jira issue-creation draft, including its users, trigger,
+   inputs, target resources, side effects, results, exclusions, and acceptance
+   tests.
 2. Resolve the P0 questions in the clarification review: ownership and roles;
    deployment and supported sites; user authentication and authorization;
    integration identity and permissions; trigger and approval model; and exact
@@ -123,8 +124,8 @@ release.
 
 ## Dependencies and Risks
 
-- Product owners must select the first workflow and approve its scope and
-  acceptance criteria.
+- Product owners must confirm the selected first workflow and approve its scope
+  and acceptance criteria.
 - Administrators must provide an appropriate Jira/Confluence test environment,
   permissions, and a supported integration method.
 - The identity model must support checking each user's access to each target;

@@ -13,9 +13,12 @@ acceptance criteria before starting the next.
 
 ## Prerequisite Gate
 
-- [ ] **T001 — Select the first automation.**
+- [x] **T001 — Select the first automation.**
   - Acceptance: The specification identifies its user goal, trigger, inputs,
     target resources, side effects, results, exclusions, and acceptance cases.
+  - Result: A draft Jira issue-creation workflow is documented in the
+    specification; remaining decisions and implementation approval are tracked
+    by T002–T006.
 - [ ] **T002 — Define users and access.**
   - Acceptance: Owners approve personas, application authentication, roles,
     per-operation and per-resource permissions, and revocation behavior.

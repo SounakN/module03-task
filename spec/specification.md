@@ -4,27 +4,54 @@
 
 **Created**: 2026-12-23
 
-**Status**: Draft — blocked on workflow and integration decisions
+**Status**: Draft — first workflow selected; implementation blocked on
+integration, access, and remaining design decisions
 
 **Input**: Build a Jira/Confluence automation web application using the stack
 and principles in [constitution.md](./constitution.md).
 
+**Launcher prototype:** The user subsequently selected Jira Cloud redirects
+for both issue creation and tracking. The current launcher accepts a Jira Cloud
+site URL and links to Jira; issue creation, tracking, sign-in, and permissions
+remain in Jira. It does not implement the in-app form or other broader
+requirements below. Those requirements and the implementation gate remain
+open pending a specification update and approval.
+
 ## Scope and Clarifications
 
 The application is intended for people authorized to use an organization's Jira
-and Confluence systems. It will provide a web interface for approved
-automations. Specific user roles, automations, and target resources have not
-been supplied; the scenarios below describe shared safeguards, not an
-approved feature list.
+and Confluence systems. The selected first workflow is creating a Jira issue
+from a form. The requester is the initial intended user; additional roles and
+access rules remain undefined. Workflow details below are a draft for
+confirmation, not approval to implement.
 
 **In scope for specification**: access control, interaction with authorized
 Jira/Confluence operations, clear outcomes, error handling, and safe handling
 of credentials and data.
 
-**Not yet defined**: which Jira issues or Confluence pages are read or changed,
-which automations are offered, and whether operations run interactively,
-on a schedule, or in response to events. No specific workflow or integration
-deployment is approved by this document.
+**Not yet defined**: the Jira deployment and project, specific permissions,
+additional workflows, and whether other automations run on a schedule or in
+response to events. No integration deployment is approved by this document.
+
+### First Workflow — Create a Jira Issue
+
+- **Goal and user**: The requester, subject to the approved access rules,
+  creates a Jira issue without leaving the application.
+- **Trigger**: The user manually submits an issue-creation form.
+- **Proposed inputs**: Target Jira project, issue type, summary, and any
+  additional fields required for that project and issue type. The exact fields
+  and how they are selected require confirmation.
+- **Target and side effect**: Create one issue in the selected authorized Jira
+  project. The target Jira site and allowed projects remain to be decided.
+- **Result**: On confirmed success, show the issue key and a link. On rejection,
+  show an error; if the outcome is uncertain, make that uncertainty clear and
+  do not silently retry.
+- **Exclusions for this first workflow**: Editing existing issues, bulk
+  creation, scheduled creation, and creating or modifying Confluence pages.
+  These exclusions do not decide the scope of later features.
+- **Open decisions**: Authentication and authorization, exact field
+  requirements, confirmation behavior, duplicate handling, and safe recovery
+  from an uncertain result remain subject to T002–T005 and approval.
 
 ## User Scenarios & Testing
 
@@ -32,29 +59,35 @@ The priorities below are provisional. Each scenario must be refined for a
 specific approved automation before it can become an implementation-ready
 feature.
 
-### User Story 1 - Run an Authorized Automation (Priority: P1)
+### User Story 1 - Create a Jira Issue (Priority: P1)
 
-An authorized user chooses an approved automation and supplies the information
-needed for its defined operation. The application identifies the intended
-action and scope before making changes and reports the outcome.
+An authorized user enters issue details and submits the form. The application
+identifies the intended action and project before creating the issue and
+reports the outcome.
 
 **Why this priority**: An authorized, understandable operation is the core
 value of the application.
 
-**Independent test**: For one approved automation, use a test integration and
-account to submit valid inputs and verify that the intended operation and
-outcome match its approved specification.
+**Independent test**: With a controlled Jira test project and authorized test
+account, submit valid issue details and verify the resulting issue and the
+displayed key and link.
 
 **Acceptance scenarios**:
 
-1. **Given** a user authorized for an approved operation and a target resource,
-   **When** the user submits valid inputs, **Then** the application performs
-   the defined operation and shows its outcome.
-2. **Given** an operation that changes an external resource, **When** a user
-   initiates it, **Then** the application makes the intended action and scope
-   explicit before the change is made.
+1. **Given** a user authorized to create issues in a test project, **When** the
+   user submits valid issue details, **Then** one issue is created in that
+   project and its key and link are displayed.
+2. **Given** issue details ready to submit, **When** the user initiates
+   creation, **Then** the application makes the intended action and target
+   project explicit before creating the issue.
 3. **Given** invalid or incomplete inputs, **When** the user submits them,
-   **Then** the application explains the problem and makes no external change.
+   **Then** the application explains the problem and creates no issue.
+4. **Given** a user without permission to create an issue in the selected
+   project, **When** they attempt submission, **Then** access is denied and no
+   issue is created.
+5. **Given** a timeout after Jira may have received the request, **When** the
+   outcome is unknown, **Then** the application reports uncertainty and does
+   not silently retry.
 
 ### User Story 2 - Protect Access and Credentials (Priority: P1)
 
@@ -182,14 +215,15 @@ These are conceptual entities, not a prescribed database schema.
 - The selected deployment exposes supported integration interfaces.
 - The constitution specifies React 18 with Vite, Node.js with Express, and
   PostgreSQL 15 via Docker; exact versions remain to be selected.
-- No particular user roles, workflows, content retention period, or external
-  integration permissions are assumed.
+- No additional user roles or workflows, content retention period, or external
+  integration permissions are assumed beyond the draft workflow above.
 
 ## Open Decisions
 
 1. What are the target users and their roles?
-2. Which specific Jira and Confluence workflows are required, and which actions
-   may each role perform?
+2. Which additional Jira and Confluence workflows are required, and which
+   actions may each role perform? Confirm the proposed inputs and exclusions
+   for the first workflow.
 3. Is the target Jira/Confluence Cloud or Data Center, and how will the
    application connect and authenticate?
 4. How are application users authenticated, and how are their permissions

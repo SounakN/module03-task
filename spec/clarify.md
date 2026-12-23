@@ -8,6 +8,10 @@ define a deliverable Jira/Confluence automation. Resolve the P0 questions before
 planning or implementing a feature. P1 items must be resolved before releasing
 the affected functionality; P2 items can be agreed during planning.
 
+**Status note:** This is the original review snapshot. The specification now
+selects a draft Jira issue-creation workflow; its details and the remaining P0
+decisions still require approval.
+
 ## Contradictions and Tensions
 
 There are no clear direct contradictions between the two documents. The
