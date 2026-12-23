@@ -9,3 +9,5 @@
 - `create-status-report.agent.md` — Weekly status report with fixed sections and format - 'custom skill'
 - `write-meeting-notes.agent.md` — Meeting summary with action items and owners - 'custom skill'
 - `generate-jira-query.agent.md` — JQL queries for common reporting scenarios - 'MCP'
+- [`./instructions/review-pull-request.agent.md`](./review-pull-request.agent.md) — Review pull requests with focused checks across changed file types.
+  + Keywords: review PR, review pull request, code review
